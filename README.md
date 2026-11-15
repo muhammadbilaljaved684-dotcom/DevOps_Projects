@@ -86,6 +86,32 @@ flowchart LR
 
 More detail: [docs/architecture.md](docs/architecture.md) · design decisions: [docs/adr](docs/adr)
 
+### Planned: eBPF observability with Pixie (to do)
+
+Prometheus and Grafana show **how much and how often** (the SLO numbers). Pixie adds **who called whom and how slowly, per pod**, without changing the app's code: it uses **eBPF** in each node's kernel to read every HTTP request, Postgres query and DNS call as it passes.
+
+```mermaid
+flowchart LR
+  subgraph K8S["Kubernetes cluster (on-prem VMs first, then EKS)"]
+    subgraph N1["each node"]
+      KB[Linux kernel<br/>eBPF hooks] --> PEM[Pixie Edge Module<br/>DaemonSet]
+    end
+    PEM --> V[Vizier<br/>last ~24 h in cluster memory]
+  end
+  V --> UI[Pixie UI / px CLI]
+  P[Prometheus · Grafana] -. SLO numbers .- UI
+```
+
+| Step | What | Result |
+|---|---|---|
+| 1 | Check every node's kernel supports eBPF (`uname -r`, 4.14 or newer; EKS AL2023 is fine) | nodes ready |
+| 2 | Deploy Pixie to the on-prem cluster (`px deploy`) | Edge Module on every node, Vizier running |
+| 3 | Run ready-made scripts: `px/service_stats`, `px/http_data` (ingest-api), `px/pgsql_data` (CloudNativePG), `px/net_flow_graph` | request map and slowest calls, no code change |
+| 4 | Use it in a game day: slow worker → find the slow pod and query in Pixie, then compare with the Grafana SLO panel | time to find the cause, measured |
+| 5 | Repeat on EKS after the move | same view in the cloud |
+
+Status: **planned** – nothing deployed yet. How it differs from Prometheus, Datadog and plain BCC tools is drawn in the Linux Platform repo (Phase 5A).
+
 ## The SLO
 
 > **99% of uploaded spectra have a result within 30 seconds**, measured over 30 days.
