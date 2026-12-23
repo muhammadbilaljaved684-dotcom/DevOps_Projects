@@ -138,7 +138,7 @@
 <text x="665" y="716" font-size="14" font-weight="500" fill="#475569" text-anchor="start">Multi-window burn-rate alerts: 14.4× fast · 6× slow · 3-day leak</text>
 <text x="665" y="738" font-size="14" font-weight="500" fill="#475569" text-anchor="start">Every alert links a runbook · alerts unit-tested with promtool</text>
 <text x="665" y="760" font-size="14" font-weight="500" fill="#475569" text-anchor="start">Business SLI: histogram labelled by outcome, good = success ≤ 30 s</text>
-<text x="665" y="794" font-size="15" font-weight="650" fill="#991b1b" text-anchor="start" font-style="italic">Bad release → page in ~4 min → git revert → recovered</text>
+<text x="665" y="794" font-size="15" font-weight="650" fill="#991b1b" text-anchor="start" font-style="italic">Goal: bad release → page in under 5 min → git revert</text>
 <rect x="1260" y="210" width="200" height="76" rx="10" fill="#ffffff" stroke="#d97706" stroke-opacity="0.55" stroke-width="1.5" filter="url(#sh)"/>
 <rect x="1260" y="220" width="4" height="56" rx="2" fill="#d97706"/>
 <text x="1276" y="236" font-size="16" font-weight="650" fill="#0f172a" text-anchor="start">S3 · raw spectra</text>
@@ -168,7 +168,7 @@
 <rect x="1520" y="300" width="340" height="120" rx="10" fill="#ffffff" stroke="#0f172a" stroke-opacity="0.55" stroke-width="1.5" filter="url(#sh)"/>
 <rect x="1520" y="310" width="4" height="100" rx="2" fill="#0f172a"/>
 <text x="1536" y="326" font-size="16" font-weight="650" fill="#0f172a" text-anchor="start">Actions CI</text>
-<text x="1536" y="348" font-size="13.5" font-weight="400" fill="#475569" text-anchor="start">ruff · pytest (90% coverage)</text>
+<text x="1536" y="348" font-size="13.5" font-weight="400" fill="#475569" text-anchor="start">ruff · pytest (80% coverage gate)</text>
 <text x="1536" y="367" font-size="13.5" font-weight="400" fill="#475569" text-anchor="start">Trivy scan · SPDX SBOM</text>
 <text x="1536" y="386" font-size="13.5" font-weight="400" fill="#475569" text-anchor="start">cosign keyless signing</text>
 <text x="1536" y="405" font-size="13.5" font-weight="400" fill="#475569" text-anchor="start">AWS via OIDC, no stored keys</text>

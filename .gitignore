@@ -28,3 +28,4 @@ ansible/reports/
 .env
 .DS_Store
 deploy/monitoring/tests/rules.yaml
+.ansible/

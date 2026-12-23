@@ -1,6 +1,6 @@
 # 03 · Windows Server Administration
 
-Notes from building a Windows Server domain from scratch in VMs: Active Directory, Group Policy, DNS, DHCP, file services and disaster recovery. Every step has a GUI path and the PowerShell equivalent.
+Study notes for building a Windows Server domain from scratch in VMs. The build itself is [planned](../roadmap/windows-admin/README.md). Topics: Active Directory, Group Policy, DNS, DHCP, file services and disaster recovery. Every step has a GUI path and the PowerShell equivalent.
 
 **Contents**
 1. [Lab architecture](#1-lab-architecture)

@@ -1,8 +1,8 @@
 # DevOps Knowledge Base
 
-Structured engineering notes written during my **DevOps internship at Valaxy Technologies (Mar–Nov 2024)** and my own home-lab practice afterwards. Each document explains *why* a tool exists, *how* it works under the hood, and the commands I actually use, with architecture diagrams where a picture explains more than text.
+Reference notes on the topics I studied in my DevOps training (2024) and practise in my home lab, written up in October 2026. Each document explains *why* a tool exists, *how* it works under the hood, and the main commands, with architecture diagrams where a picture explains more than text.
 
-> These notes are the theory behind the hands-on work in this repository (see [LabOps](../README.md)).
+> These notes are the theory behind the hands-on work in this repository (see [LabOps](../docs/labops.md)).
 
 ## Contents
 
@@ -35,4 +35,4 @@ flowchart LR
 - **Concept first** – every section starts with the problem the tool solves.
 - **Diagrams** – rendered by GitHub with Mermaid, no images needed.
 - **Commands** – copy-paste ready, with a comment on what each one does.
-- **Check yourself** – each document ends with interview-style questions.
+- **Check yourself** – each document ends with questions to test yourself.

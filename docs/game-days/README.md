@@ -11,6 +11,6 @@ A game day is a planned failure with a written hypothesis. Run each one with ste
 
 ## Tips
 
-- **Write the hypothesis before you start.** A game day where the hypothesis turns out wrong is the most valuable kind, and the best interview story.
-- Record your screen for game day 2. Ninety seconds showing the alert, the revert, and the graph recovering is the strongest thing on your profile.
+- **Write the hypothesis before you start.** A game day where the hypothesis turns out wrong is the most valuable kind.
+- Record your screen for game day 2. Ninety seconds showing the alert, the revert, and the graph recovering explains the drill better than text.
 - Put the measured numbers in the README results table.
