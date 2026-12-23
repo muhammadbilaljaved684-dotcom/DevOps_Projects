@@ -1,6 +1,6 @@
 # 02 · Linux Administration
 
-Practical Linux system administration notes, from how the machine boots to how it is backed up. Tested on Ubuntu and RHEL-family VMs in my home lab.
+Practical Linux system administration notes, from how the machine boots to how it is backed up. My hands-on work with these topics is in the [Linux Platform](https://github.com/muhammadbilaljaved684-dotcom/Linux-Platform) repository.
 
 **Contents**
 1. [Boot process](#1-boot-process)

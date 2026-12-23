@@ -1,6 +1,6 @@
 # 01 · DevOps Course Notes
 
-Complete notes from my DevOps internship (Valaxy Technologies, 2024), organised along the path code takes from a developer's laptop to production.
+Notes on the topics from my DevOps training in 2024, organised along the path code takes from a developer's laptop to production.
 
 **Contents**
 1. [What DevOps is](#1-what-devops-is)
